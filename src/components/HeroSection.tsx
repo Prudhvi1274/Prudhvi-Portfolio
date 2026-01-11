@@ -108,7 +108,7 @@ export const HeroSection = () => {
               <ArrowDown className="ml-2 h-4 w-4" />
             </Button>
             <Button variant="heroOutline" size="lg" asChild>
-              <a href="#" download>
+              <a href="/Prudhvi_Fullstack_Web_Developer_CV.pdf" download="Prudhvi_Fullstack_Web_Developer_CV.pdf">
                 <Download className="mr-2 h-4 w-4" />
                 Download CV
               </a>
